@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Papi Trainer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d10">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Papi Trainer">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar"><h1 id="title">Papi Trainer</h1><span id="offline-pill" hidden>Offline</span></header>
+  <main id="view" aria-live="polite"></main>
+  <nav id="tabs" aria-label="Main">
+    <button data-tab="today"><span>🏠</span>Today</button>
+    <button data-tab="workouts"><span>🏋️</span>Workouts</button>
+    <button data-tab="food"><span>🍽️</span>Food</button>
+    <button data-tab="me"><span>⚙️</span>Me</button>
+  </nav>
+</div>
+<div id="sheet-root"></div>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="cam-input" accept="image/*" capture="environment" hidden>
+<input type="file" id="lib-input" accept="image/*" hidden>
+<input type="file" id="import-input" accept="application/json,.json" hidden>
+<noscript>Papi Trainer needs JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
